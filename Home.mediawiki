@@ -1,0 +1,11 @@
+Suum is a visual programming language using a flowchart. Visual programming is to develop programs using a visual interface rather than text. It’s easy to read and can only write phrases set on the interface, grammar errors are not common and can be quickly discovered and resolved even if they occur.
+However, existing visual programming languages have never been used as mainstream programming languages because of one fatal problem. The problem is that mouse input is forced. You should move your 
+hands between the keyboard and the mouse because entering variable names or numbers eventually requires the use of a keyboard. Also It's cumbersome 
+to drag syntax from interface. To solve this issue, Suum language is designed to allow the creation of syntax using shortcuts, allowing the development of 
+programs with only a keyboard without a mouse. This allows for quick and easy development like a text-based programming language. In addition, Suum is a programming language with various advantages, such as improving the grammar structure more efficiently and minimizing the possibility of errors that may occur during program execution.
+== Steam Store ==
+(https://store.steampowered.com/app/3594080/Suum/?beta=0) ==
+== Youtube ==
+(https://youtube.com/@suumlang?feature=shared)
+== Website ==
+(https://www.suum.pro)
