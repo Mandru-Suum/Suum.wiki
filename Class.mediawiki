@@ -1,0 +1,12 @@
+When you create a project, there is a class selection screen. You can create classes by pressing the class button in the interface or by typing. You can open the class by clicking it once more in the selected state or by entering Enter. Classes in other files cannot be modified.
+
+In the class, There's class definition in top, and abstract functions in middle, and access area that public, protected, private in bottom. You can create functions or variables at the access areas.
+
+== Inheritance ==
+You can get inheritance by down arrow key in the class definition and write a class that you want to inherit. When a class inherit other class, that class can use inherit target class' contents.
+
+You can get multi inheritance by right arrow key. Multi inheritance target cam only be interfaces and ancestor classes. Interfaces are classes that only have abstract function and Ancestor classes are made by classes that doesn't get inheritance with space-bar in the class definition.
+== Generic ==
+You can make generics by alt g key in the class definition.
+== Access Area ==
+You can create variables, functions, and accessor here.
